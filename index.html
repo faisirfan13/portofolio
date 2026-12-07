@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUHAMMAD FARIS IRFAN | Full Stack Developer</title>
+  <meta name="description" content="Portofolio Full Stack Developer: proyek, keahlian, dan kontak.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="nav">
+    <nav class="wrap nav-in" aria-label="Utama">
+      <a class="logo" href="#home">FARIS IRFAN</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+      <ul id="links" class="links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <button class="theme" id="themeBtn" aria-label="Ganti tema">◐</button>
+    </nav>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="hero-text">
+        <p class="hello">Halo, saya</p>
+        <h1>MUHAMMAD FARIS IRFAN,<br>Full Stack Developer</h1>
+        <p class="lead">Saya membangun aplikasi web yang cepat, rapi, dan mudah dirawat dengan TypeScript, React, dan
+          Node.js.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">Lihat proyek</a>
+          <a class="btn" href="#contact">Hubungi saya</a>
+        </div>
+        <ul class="social">
+          <li><a href="cv.pdf">CV</a></li>
+          <li><a href="https://linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/faisirfan13" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="assets/profile.jpg" alt="Foto profil" width="900" height="1600">
+      </figure>
+    </section>
+
+    <section class="wrap sec" id="about">
+      <h2>Tentang saya</h2>
+      <div class="about">
+        <p>Saya developer dengan fokus pada produk web end-to-end: dari desain antarmuka sampai API dan basis data. Saya
+          suka kode yang sederhana, teruji, dan mudah dipahami tim.</p>
+        <p>Di luar pekerjaan, saya belajar teknologi baru dan berbagi catatan lewat tulisan dan proyek sumber terbuka.
+        </p>
+        <dl class="stats">
+          <div>
+            <dt>Tahun pengalaman</dt>
+            <dd data-count="5">0</dd>
+          </div>
+          <div>
+            <dt>Proyek selesai</dt>
+            <dd data-count="30">0</dd>
+          </div>
+          <div>
+            <dt>Klien dan tim</dt>
+            <dd data-count="12">0</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="skills">
+      <h2>Keahlian</h2>
+      <div class="skills" id="skillList"></div>
+    </section>
+
+    <section class="wrap sec" id="projects">
+      <h2>Proyek</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter proyek"></div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section class="wrap sec" id="experience">
+      <h2>Pengalaman</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="wrap sec" id="contact">
+      <h2>Mari bekerja sama</h2>
+      <p class="lead small">Punya proyek atau lowongan? Kirim pesan dan saya balas dalam 1–2 hari kerja.</p>
+      <form id="contactForm" class="form" novalidate>
+        <label>Nama <input name="name" required autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label class="full">Pesan <textarea name="message" rows="5" required></textarea></label>
+        <p class="msg" id="formMsg" role="status"></p>
+        <button class="btn primary" type="submit">Kirim pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="year"></span> Nama Anda. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    <a href="#home">Kembali ke atas</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
